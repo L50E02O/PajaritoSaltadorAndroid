@@ -113,9 +113,10 @@ La APK generada suele quedar en `app/build/outputs/apk/release/`. Para compartir
 
 ## Estructura relevante
 
-- `app/src/main/java/com/pajaritosaltador/game/` — código del juego (lógica, vistas, ViewModels, servicio de música).
-- `app/src/test/` — pruebas unitarias de la lógica.
-- `doc/` — **documentación para desarrolladores** (releases en GitHub, contexto del proyecto y mapa de código); ver [`doc/README.md`](doc/README.md).
+- `app/src/main/java/com/pajaritosaltador/game/` — código original del juego Android en Kotlin (lógica, vistas, ViewModels, servicio de música).
+- `app/src/test/` — pruebas unitarias JUnit del proyecto Android original.
+- `godot/` — **nueva implementación multiplataforma en Godot Engine 4** (GDScript tipado, Android/Windows/Linux/Web/macOS/iOS); ver [`godot/README.md`](godot/README.md).
+- `doc/` — **documentación para desarrolladores** (releases en GitHub, contexto del proyecto y matriz de migración a Godot en [`doc/MIGRACION_GODOT.md`](doc/MIGRACION_GODOT.md)); ver [`doc/README.md`](doc/README.md).
 - `releases/` — APK de distribución opcional versionada en el repo (no sustituye a GitHub Releases).
 
 ---

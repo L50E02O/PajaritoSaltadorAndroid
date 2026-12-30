@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bo28uwdq06a2w"]
+
+[ext_resource type="Script" uid="uid://cy3hrhmtvy861" path="res://scripts/game/background_renderer.gd" id="1_bg"]
+[ext_resource type="PackedScene" path="res://scenes/obstacles/obstacles_layer.tscn" id="2_obs"]
+[ext_resource type="PackedScene" path="res://scenes/player/bird.tscn" id="3_bird"]
+
+[node name="WorldRoot" type="Node2D" unique_id=303806175]
+
+[node name="BackgroundRenderer" type="Node2D" parent="." unique_id=1604664795]
+script = ExtResource("1_bg")
+
+[node name="ObstaclesRenderer" parent="." unique_id=758306129 instance=ExtResource("2_obs")]
+
+[node name="BirdRenderer" parent="." unique_id=747950092 instance=ExtResource("3_bird")]

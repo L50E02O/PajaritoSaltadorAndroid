@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://fay6h758fjhw"]
+
+[ext_resource type="Script" uid="uid://dlngcs24bjfmt" path="res://scripts/obstacles/obstacles_renderer.gd" id="1_obs"]
+
+[node name="ObstaclesRenderer" type="Node2D" unique_id=755164268]
+script = ExtResource("1_obs")

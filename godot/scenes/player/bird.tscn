@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dlfnqvi2cenl0"]
+
+[ext_resource type="Script" uid="uid://dw84ch2oci4l8" path="res://scripts/player/bird_renderer.gd" id="1_bird"]
+
+[node name="BirdRenderer" type="Node2D" unique_id=1019535173]
+script = ExtResource("1_bird")

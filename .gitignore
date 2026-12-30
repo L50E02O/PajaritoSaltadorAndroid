@@ -80,3 +80,9 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 
+# Godot 4 cache and export builds
+godot/.godot/
+godot/builds/
+godot/export_credentials.cfg
+
+
