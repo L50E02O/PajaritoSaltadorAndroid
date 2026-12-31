@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bd6kqxlujvtxl"]
+
+[ext_resource type="Script" uid="uid://c4xr1ayxln8fk" path="res://scripts/core/game_manager.gd" id="1_gm"]
+[ext_resource type="PackedScene" uid="uid://bo28uwdq06a2w" path="res://scenes/game/game_world.tscn" id="2_world"]
+[ext_resource type="Script" uid="uid://y4wbsk0227nq" path="res://scripts/audio/audio_manager.gd" id="3_audio"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ui_layer.tscn" id="4_ui"]
+
+[node name="Main" type="Node" unique_id=59126865]
+script = ExtResource("1_gm")
+
+[node name="WorldRoot" parent="." unique_id=1770611631 instance=ExtResource("2_world")]
+
+[node name="AudioManager" type="Node" parent="." unique_id=378615534]
+script = ExtResource("3_audio")
+
+[node name="UIManager" parent="." unique_id=1536165035 instance=ExtResource("4_ui")]
