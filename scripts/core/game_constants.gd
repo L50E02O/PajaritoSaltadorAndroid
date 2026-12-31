@@ -91,5 +91,5 @@ const COLOR_ARC_TRACK: Color = Color(1.0, 1.0, 1.0, 60.0 / 255.0)
 const COLOR_ARC_ACTIVE: Color = Color("#FFD700")
 const COLOR_ARC_COOLDOWN: Color = Color("#B0BEC5")
 
-const APP_VERSION_NAME: String = "1.1.1"
-const APP_VERSION_CODE: int = 2
+const APP_VERSION_NAME: String = "2.0.0"
+const APP_VERSION_CODE: int = 3
